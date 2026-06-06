@@ -1,0 +1,15 @@
+# Large video starter project (not part of the kit)
+ai_video_workflow_local_starter/
+ai_video_workflow_local_starter.zip
+
+# Python venv
+.venv/
+__pycache__/
+*.pyc
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Git
+.git/
